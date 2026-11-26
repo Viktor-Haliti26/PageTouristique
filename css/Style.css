@@ -1,26 +1,73 @@
-html * {
+/* =========================================================
+   Site Pérou — feuille de style
+   ========================================================= */
+
+/* ---------- Variables ---------- */
+:root {
+    --rouge: #d91023;
+    /* rouge du drapeau péruvien */
+    --rouge-fonce: #8b0a17;
+    --blanc: #ffffff;
+    --fond: #190108;
+    --fond-clair: #2a0611;
+    --texte: #f5f0f1;
+
+    --police: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    --rayon: 28px;
+    --transition: 0.3s ease;
+    --espace-section: clamp(50px, 8vw, 100px);
+}
+
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 html {
     scroll-behavior: smooth;
 }
 
+body {
+    font-family: var(--police);
+    background-color: var(--fond);
+    color: var(--texte);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: color var(--transition);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--rouge);
+    outline-offset: 4px;
+}
+
+/* ---------- En-tête ---------- */
 header {
     min-height: 70vh;
     display: flex;
-    flex-direction: row;
-    /* align-items: top; */
+    flex-direction: column;
     text-align: center;
-    /* width: 1200px;
-    height: 400px; */
-    background: url("../image/Machu_Picchu_fond_3823x2008.jpg") top / cover no-repeat;
     font-weight: bold;
+    background:
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0) 35%),
+        url("../image/Machu_Picchu_fond_3823x2008.jpg") top / cover no-repeat;
 }
 
+<<<<<<< HEAD
 header a,
 footer a {
     color: inherit;
@@ -32,17 +79,26 @@ header li:hover {
     color: red
 }
 
+=======
+/* Barre de navigation */
+>>>>>>> 9852f1fa44a87e67212c5ff2b49cfd3b87fd8a31
 header div {
+    position: sticky;
+    top: 0;
+    z-index: 10;
     display: flex;
-    flex-direction: row;
-    /* align-items: top; */
-    text-align: center;
-    width: 100vw;
-    height: 10vh;
-    color: #ffffff;
-    transition: 0.5s;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    width: 100%;
+    min-height: 10vh;
+    padding: 0.5rem 3vw;
+    color: var(--blanc);
+    transition: background-color var(--transition), color var(--transition);
 }
 
+<<<<<<< HEAD
 header div:Hover {
     background-color: white;
     opacity: 0.8;
@@ -60,189 +116,200 @@ header div>nav {
     width: 60vw;
     font-size: 25px;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+=======
+/* rgba au lieu d'opacity : le texte reste net */
+header div:hover {
+    background-color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(6px);
+    color: #111;
+}
+
+header div h1 {
+    font-size: clamp(2rem, 5vw, 3.75rem);
+    line-height: 1;
+}
+
+header div:hover h1,
+header div:hover .e_et_o {
+    color: var(--rouge);
+}
+
+.PETU {
+    color: var(--rouge);
+}
+
+.e_et_o {
+    color: var(--blanc);
+    transition: color var(--transition);
+}
+
+header div>nav {
+    flex: 1 1 auto;
+    max-width: 60vw;
+    font-size: clamp(1.1rem, 2vw, 1.55rem);
+>>>>>>> 9852f1fa44a87e67212c5ff2b49cfd3b87fd8a31
 }
 
 header div ul {
     display: flex;
     justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 1rem;
     list-style: none;
-    margin-top: 2vw;
 }
 
-header div h1 {
-    margin-top: 11px;
-    margin-right: 5vw;
-    margin-left: 3vw;
-    font-size: 60px;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+header li {
+    position: relative;
+    transition: color var(--transition);
 }
 
+<<<<<<< HEAD
 .PETU {
     color: red;
+=======
+/* Soulignement animé au survol */
+header li::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 2px;
+    background: var(--rouge);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform var(--transition);
+>>>>>>> 9852f1fa44a87e67212c5ff2b49cfd3b87fd8a31
 }
 
-.e_et_o {
-    color: white;
+header li:hover {
+    color: var(--rouge);
 }
 
+<<<<<<< HEAD
 /* header div:Hover .PETU {
     color: red;
 } */
 
 header div:Hover .e_et_o {
     color: red;
+=======
+header li:hover::after {
+    transform: scaleX(1);
+>>>>>>> 9852f1fa44a87e67212c5ff2b49cfd3b87fd8a31
 }
 
+/* ---------- Contenu principal ---------- */
 main {
     display: flow-root;
     min-height: 40vh;
-    background-color: #190108;
+    background-color: var(--fond);
+    color: var(--blanc);
 }
 
 #PMenuMain {
-    display: block;
-    width: 50vw;
-    color: #ffffff;
-    font-size: 30px;
+    width: min(90%, 900px);
+    margin: 3vw auto 0;
+    font-size: clamp(1.25rem, 2.5vw, 1.9rem);
     text-align: center;
-    margin: 0% auto;
-    margin-top: 3vw;
 }
 
 #Bienvenu {
     display: inline-block;
-    text-decoration: underline;
     margin: 2vw;
-}
-
-#drapeau h1 {
-    color: #ffffff;
-    font-size: 40px;
-    text-align: center;
-    margin: 100px;
     text-decoration: underline;
+    text-decoration-color: var(--rouge);
+    text-underline-offset: 8px;
 }
 
+/* Titres de section (mutualisés) */
+#drapeau h1,
+#histoire h1,
+#Touriste h1 {
+    margin: var(--espace-section) auto;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: var(--rouge);
+    text-decoration-thickness: 3px;
+    text-underline-offset: 10px;
+}
+
+/* Sous-titres */
+.texte h2,
+.texteNav h2 {
+    margin: 2rem auto;
+    font-size: clamp(1.4rem, 3vw, 1.9rem);
+    text-align: center;
+}
+
+/* Images arrondies */
+#drapeau img,
+#partie1 img,
+#partie2 img,
+#partie3 img,
+.PageTouriste img {
+    border-radius: var(--rayon);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* ---------- Drapeau ---------- */
 #drapeau>div {
     display: flex;
-    flex-direction: row;
     justify-content: space-around;
     align-items: center;
-    margin-bottom: 100px;
-}
-
-#drapeau img {
-    border-radius: 28px;
-    margin-right: 50px;
+    gap: 50px;
+    padding: 0 5vw;
+    margin-bottom: var(--espace-section);
 }
 
 #drapeau p {
+    max-width: 50vw;
+    font-size: clamp(1.1rem, 2.2vw, 1.9rem);
+}
+
+/* ---------- Histoire ---------- */
+#partie1,
+#partie2,
+#partie3 {
     display: flex;
-    flex-wrap: wrap;
-    width: 50vw;
-    color: #ffffff;
-    font-size: 30px;
-}
-
-#histoire h1 {
-    color: #ffffff;
-    font-size: 40px;
-    text-align: center;
-    margin: 100px;
-    text-decoration: underline;
-}
-
-#partie1 img {
-    border-radius: 28px;
-}
-
-.texte h2 {
-    color: #ffffff;
-    font-size: 30px;
-    text-align: center;
-    margin: 50px;
-}
-
-.texte p {
-    display: flex;
-    flex-wrap: wrap;
-    width: 50vw;
-    color: #ffffff;
-    font-size: 23px;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+    padding: 0 5vw;
+    margin-bottom: var(--espace-section);
 }
 
 .texte {
-    margin-bottom: 100px;
     display: flex;
     flex-direction: column;
     text-align: center;
+    margin-bottom: var(--espace-section);
 }
 
-#partie1 {
+.texte p {
+    max-width: 50vw;
+    margin: 0 auto;
+    font-size: clamp(1rem, 1.8vw, 1.45rem);
+}
+
+/* ---------- Pages touristiques ---------- */
+#listeTouriste {
     display: flex;
-    flex-direction: row;
-    align-items: center;
     justify-content: space-around;
-    margin-bottom: 100px;
-}
-
-#partie2 img {
-    border-radius: 28px;
-}
-
-#partie2 {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-around;
-    margin-bottom: 100px;
-}
-
-#partie3 img {
-    border-radius: 28px;
-}
-
-#partie3 {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-around;
-    margin-bottom: 100px;
-}
-
-#Touriste h1 {
-    color: #ffffff;
-    font-size: 40px;
-    text-align: center;
-    margin: 100px;
-    text-decoration: underline;
-}
-
-.texteNav h2 {
-    color: #ffffff;
-    font-size: 30px;
-    text-align: center;
-    margin: 50px;
-}
-
-.texteNav p {
-    display: flex;
     flex-wrap: wrap;
-    flex-direction: column;
-    width: 30vw;
-    color: #ffffff;
-    font-size: 18px;
-    text-align: center;
+    gap: 40px;
+    padding: 0 3vw;
+    margin-bottom: var(--espace-section);
 }
 
-.texteNav {
-    margin-bottom: 3vh;
-    display: flex;
-    flex-direction: column;
+.PageTouriste {
+    list-style: none;
     text-align: center;
 }
 
 .PageTouriste img {
+<<<<<<< HEAD
     border-radius: 28px;
     width: 70%;
     transition: width 0.5s;
@@ -267,16 +334,48 @@ main {
     justify-content: center;
     
     /* margin-bottom: 100px; */
+=======
+    width: 25vw;
+    margin: 0 auto;
+    /* transform au lieu de width : pas de saut de mise en page */
+    transition: transform var(--transition), box-shadow var(--transition);
 }
 
+.PageTouriste a:hover img,
+.PageTouriste a:focus-visible img {
+    transform: scale(1.06);
+    box-shadow: 0 15px 40px rgba(217, 16, 35, 0.35);
+}
+
+.texteNav {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-bottom: 3vh;
+>>>>>>> 9852f1fa44a87e67212c5ff2b49cfd3b87fd8a31
+}
+
+.texteNav p {
+    max-width: 30vw;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+/* ---------- Pied de page ---------- */
 footer {
     min-height: 10vh;
+<<<<<<< HEAD
     background-color: #190108;
     color: #ffffff;
 }
 
 footer a:hover {
     color: darkred
+=======
+    padding: 1.5rem 0;
+    background-color: var(--fond);
+    color: var(--blanc);
+>>>>>>> 9852f1fa44a87e67212c5ff2b49cfd3b87fd8a31
 }
 
 footer div {
@@ -290,10 +389,73 @@ footer p {
     margin: 10px;
 }
 
+footer a:hover {
+    color: var(--rouge);
+}
+
 hr {
     width: 85%;
+    height: 2px;
     margin: 0 auto;
     border: none;
-    height: 2px;
-    background-color: #ffffff;
+    /* séparateur aux couleurs du drapeau : rouge / blanc / rouge */
+    background: linear-gradient(to right,
+            var(--rouge) 0 33%,
+            var(--blanc) 33% 66%,
+            var(--rouge) 66% 100%);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+    header div {
+        justify-content: center;
+    }
+
+    header div>nav {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    #drapeau>div,
+    #partie1,
+    #partie2,
+    #partie3 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #drapeau p,
+    .texte p,
+    .texteNav p {
+        max-width: 90vw;
+    }
+
+    .PageTouriste img {
+        width: 70vw;
+    }
+}
+
+@media (max-width: 500px) {
+    header div ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .PageTouriste img {
+        width: 90vw;
+    }
+}
+
+/* Respect des préférences d'accessibilité */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+    }
 }
