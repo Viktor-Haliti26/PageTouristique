@@ -67,7 +67,6 @@ header {
         url("../image/Machu_Picchu_fond_3823x2008.jpg") top / cover no-repeat;
 }
 
-<<<<<<< HEAD
 header a,
 footer a {
     color: inherit;
@@ -79,9 +78,6 @@ header li:hover {
     color: red
 }
 
-=======
-/* Barre de navigation */
->>>>>>> 9852f1fa44a87e67212c5ff2b49cfd3b87fd8a31
 header div {
     position: sticky;
     top: 0;
@@ -98,7 +94,6 @@ header div {
     transition: background-color var(--transition), color var(--transition);
 }
 
-<<<<<<< HEAD
 header div:Hover {
     background-color: white;
     opacity: 0.8;
@@ -116,38 +111,6 @@ header div>nav {
     width: 60vw;
     font-size: 25px;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-=======
-/* rgba au lieu d'opacity : le texte reste net */
-header div:hover {
-    background-color: rgba(255, 255, 255, 0.85);
-    backdrop-filter: blur(6px);
-    color: #111;
-}
-
-header div h1 {
-    font-size: clamp(2rem, 5vw, 3.75rem);
-    line-height: 1;
-}
-
-header div:hover h1,
-header div:hover .e_et_o {
-    color: var(--rouge);
-}
-
-.PETU {
-    color: var(--rouge);
-}
-
-.e_et_o {
-    color: var(--blanc);
-    transition: color var(--transition);
-}
-
-header div>nav {
-    flex: 1 1 auto;
-    max-width: 60vw;
-    font-size: clamp(1.1rem, 2vw, 1.55rem);
->>>>>>> 9852f1fa44a87e67212c5ff2b49cfd3b87fd8a31
 }
 
 header div ul {
@@ -163,40 +126,20 @@ header li {
     transition: color var(--transition);
 }
 
-<<<<<<< HEAD
 .PETU {
     color: red;
-=======
-/* Soulignement animé au survol */
-header li::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: -4px;
-    width: 100%;
-    height: 2px;
-    background: var(--rouge);
-    transform: scaleX(0);
-    transform-origin: center;
-    transition: transform var(--transition);
->>>>>>> 9852f1fa44a87e67212c5ff2b49cfd3b87fd8a31
 }
 
 header li:hover {
     color: var(--rouge);
 }
 
-<<<<<<< HEAD
 /* header div:Hover .PETU {
     color: red;
 } */
 
 header div:Hover .e_et_o {
     color: red;
-=======
-header li:hover::after {
-    transform: scaleX(1);
->>>>>>> 9852f1fa44a87e67212c5ff2b49cfd3b87fd8a31
 }
 
 /* ---------- Contenu principal ---------- */
@@ -309,7 +252,6 @@ main {
 }
 
 .PageTouriste img {
-<<<<<<< HEAD
     border-radius: 28px;
     width: 70%;
     transition: width 0.5s;
@@ -334,25 +276,6 @@ main {
     justify-content: center;
     
     /* margin-bottom: 100px; */
-=======
-    width: 25vw;
-    margin: 0 auto;
-    /* transform au lieu de width : pas de saut de mise en page */
-    transition: transform var(--transition), box-shadow var(--transition);
-}
-
-.PageTouriste a:hover img,
-.PageTouriste a:focus-visible img {
-    transform: scale(1.06);
-    box-shadow: 0 15px 40px rgba(217, 16, 35, 0.35);
-}
-
-.texteNav {
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-    margin-bottom: 3vh;
->>>>>>> 9852f1fa44a87e67212c5ff2b49cfd3b87fd8a31
 }
 
 .texteNav p {
@@ -364,18 +287,12 @@ main {
 /* ---------- Pied de page ---------- */
 footer {
     min-height: 10vh;
-<<<<<<< HEAD
     background-color: #190108;
     color: #ffffff;
 }
 
 footer a:hover {
     color: darkred
-=======
-    padding: 1.5rem 0;
-    background-color: var(--fond);
-    color: var(--blanc);
->>>>>>> 9852f1fa44a87e67212c5ff2b49cfd3b87fd8a31
 }
 
 footer div {
