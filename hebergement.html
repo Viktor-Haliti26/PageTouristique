@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Page Touristique Acceuil</title>
+    <title>Hébergement au Pérou</title>
     <link rel="stylesheet" href="./css/Style.css">
 </head>
 
@@ -18,11 +18,10 @@
                 </h1>
             </a>
 
-
-
-
             <nav>
                 <ul>
+                    <li><a href="index.html">Accueil</a></li>
+
                     <li><a href="drapeau.html">Histoire du drapeau</a></li>
 
                     <li><a href="histoire.html">Histoire du Pérou</a></li>
@@ -31,6 +30,7 @@
 
                     <li><a href="vol.html">Vol</a></li>
 
+                    <li><a href="hebergement.html" aria-current="page">Hébergement</a></li>
                 </ul>
             </nav>
         </div>
@@ -38,8 +38,79 @@
     </header>
 
     <main>
-        <p id="PMenuMain"><span id="Bienvenu">Bienvenue dans la page d'hebergement du Pérou.</span> <br> Ici, vous allez
-            voir comment passer un séjour au Pérou</p>
+        <p id="PMenuMain"><span id="Bienvenu">Bienvenue dans la page d'hébergement du Pérou.</span> <br> Ici, vous allez
+            voir où dormir pendant votre séjour au Pérou.</p>
+
+        <section id="hebergement">
+            <h1>Où dormir ?</h1>
+
+            <div class="etape">
+                <img src="./image/Fete_du_soleil.jpg" alt="Fête du soleil à Cusco">
+                <div class="texte">
+                    <span class="numero">01</span>
+                    <h2>Cusco, l'ancienne capitale inca</h2>
+                    <p>
+                        Cusco est la ville idéale pour commencer. On y trouve des hôtels de toutes les tailles,
+                        souvent dans de vieilles maisons coloniales. La ville est à environ 3 400 mètres
+                        d'altitude : il faut prendre une ou deux journées pour s'habituer.
+                    </p>
+                </div>
+            </div>
+
+            <div class="etape inverse">
+                <img src="./image/Machu_Picchu.jpg" alt="Machu Picchu">
+                <div class="texte">
+                    <span class="numero">02</span>
+                    <h2>Aguas Calientes, au pied du Machu Picchu</h2>
+                    <p>
+                        Ce petit village se trouve juste en bas du Machu Picchu. Dormir ici permet de monter
+                        sur le site très tôt le matin, avant l'arrivée des autres touristes.
+                    </p>
+                </div>
+            </div>
+
+            <div class="etape">
+                <img src="./image/Lac_Titicaca.jpg" alt="Lac Titicaca">
+                <div class="texte">
+                    <span class="numero">03</span>
+                    <h2>Chez l'habitant au lac Titicaca</h2>
+                    <p>
+                        Sur certaines îles du lac, on peut dormir chez une famille. On partage les repas et on
+                        découvre la vie des habitants. C'est simple, mais c'est un souvenir unique.
+                    </p>
+                </div>
+            </div>
+
+            <div class="etape inverse">
+                <img src="./image/Canyon_de_Colca.jpg" alt="Canyon de Colca">
+                <div class="texte">
+                    <span class="numero">04</span>
+                    <h2>Un lodge dans le canyon de Colca</h2>
+                    <p>
+                        Dans la vallée de Colca, de petits hôtels en pierre, appelés lodges, sont entourés
+                        de montagnes. Certains ont même des sources d'eau chaude.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="conseils">
+            <h2>Nos conseils</h2>
+            <div class="cartes">
+                <div class="carte">
+                    <h3>Réserver tôt</h3>
+                    <p>Près du Machu Picchu, les hôtels sont vite complets, surtout de juin à août.</p>
+                </div>
+                <div class="carte">
+                    <h3>Penser à l'altitude</h3>
+                    <p>À Cusco et au lac Titicaca, les nuits sont froides. Prévoir des vêtements chauds.</p>
+                </div>
+                <div class="carte">
+                    <h3>Préparer le voyage</h3>
+                    <p>Pour savoir comment venir depuis la Suisse, voir la page <a href="vol.html">Vol</a>.</p>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer>
@@ -48,7 +119,7 @@
 
         <div>
             <p>
-                copy; 2026 – Viktor Haliti - IFDAP1D
+                &copy; 2026 – Viktor Haliti - IFDAP1D
             </p>
 
             <p>
